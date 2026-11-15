@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OrdenesView</class>
+ <widget class="QWidget" name="frm_ordenes">
+  <property name="windowTitle"><string>Órdenes de servicio</string></property>
+  <property name="minimumSize"><size><width>850</width><height>520</height></size></property>
+  <layout class="QVBoxLayout" name="layout_principal">
+   <item><widget class="QLabel" name="lbl_estado"><property name="text"><string>Órdenes de servicio</string></property></widget></item>
+   <item><widget class="QTableWidget" name="tbl_ordenes"><property name="alternatingRowColors"><bool>true</bool></property><property name="columnCount"><number>7</number></property><property name="rowCount"><number>0</number></property><property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property><property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property><property name="selectionMode"><enum>QAbstractItemView::SingleSelection</enum></property><column><property name="text"><string>Orden</string></property></column><column><property name="text"><string>Cliente</string></property></column><column><property name="text"><string>Estado</string></property></column><column><property name="text"><string>Técnico</string></property></column><column><property name="text"><string>Servicio</string></property></column><column><property name="text"><string>Cantidad</string></property></column><column><property name="text"><string>Total</string></property></column></widget></item>
+   <item><layout class="QHBoxLayout" name="layout_acciones_orden"><item><widget class="QPushButton" name="btn_crear"><property name="text"><string>Nueva orden</string></property></widget></item><item><widget class="QPushButton" name="btn_detalle"><property name="text"><string>Agregar servicio</string></property></widget></item><item><widget class="QPushButton" name="btn_asignar"><property name="text"><string>Asignar personal</string></property></widget></item><item><widget class="QPushButton" name="btn_programar"><property name="text"><string>Programar</string></property></widget></item></layout></item>
+   <item><layout class="QHBoxLayout" name="layout_acciones_estado"><item><widget class="QPushButton" name="btn_estado"><property name="text"><string>Cambiar estado</string></property></widget></item><item><widget class="QPushButton" name="btn_conformidad"><property name="text"><string>Confirmar conformidad</string></property></widget></item><item><widget class="QPushButton" name="btn_actualizar"><property name="text"><string>Actualizar</string></property></widget></item><item><spacer name="espaciador"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item><item><widget class="QPushButton" name="btn_cerrar"><property name="text"><string>Cerrar</string></property></widget></item></layout></item>
+  </layout>
+ </widget><resources/><connections/>
+</ui>
+

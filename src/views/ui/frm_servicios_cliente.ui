@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ServiciosPorClienteDialog</class>
+ <widget class="QDialog" name="frm_servicios_cliente">
+  <property name="windowTitle"><string>Servicios por cliente</string></property>
+  <property name="minimumSize"><size><width>900</width><height>500</height></size></property>
+  <layout class="QVBoxLayout" name="layout_principal">
+   <property name="leftMargin"><number>16</number></property><property name="topMargin"><number>16</number></property><property name="rightMargin"><number>16</number></property><property name="bottomMargin"><number>16</number></property><property name="spacing"><number>10</number></property>
+   <item><widget class="QLabel" name="lbl_titulo"><property name="text"><string>Consulta de servicios por cliente</string></property></widget></item>
+   <item><layout class="QHBoxLayout" name="layout_cliente"><item><widget class="QLabel" name="lbl_cliente"><property name="text"><string>Cliente:</string></property></widget></item><item><widget class="QComboBox" name="cbx_cliente"/></item></layout></item>
+   <item><widget class="QTableWidget" name="tbl_detalles"><property name="alternatingRowColors"><bool>true</bool></property><property name="columnCount"><number>8</number></property><property name="rowCount"><number>0</number></property><property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property><property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property><column><property name="text"><string>Orden</string></property></column><column><property name="text"><string>Fecha</string></property></column><column><property name="text"><string>Estado</string></property></column><column><property name="text"><string>Servicio</string></property></column><column><property name="text"><string>Cantidad</string></property></column><column><property name="text"><string>Precio aplicado</string></property></column><column><property name="text"><string>Subtotal</string></property></column><column><property name="text"><string>Total orden</string></property></column></widget></item>
+   <item><layout class="QHBoxLayout" name="layout_acciones"><item><widget class="QLabel" name="lbl_estado"><property name="text"><string>Selecciona un cliente.</string></property></widget></item><item><spacer name="espaciador"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item><item><widget class="QPushButton" name="btn_cerrar"><property name="text"><string>Cerrar</string></property></widget></item></layout></item>
+  </layout>
+ </widget><resources/><connections/>
+</ui>

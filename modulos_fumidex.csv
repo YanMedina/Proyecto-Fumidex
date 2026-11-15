@@ -1,0 +1,6 @@
+N.,Integrante,Modulo asignado,Responsabilidad principal,Entidades,Modelo y procedimientos
+1,Samuel,M01 Seguridad y acceso,Registro y autenticacion de usuarios y empleados,Usuario Empleado,UsuarioModel; sp_autenticar_usuario sp_crear_usuario sp_crear_empleado
+2,Jefferson,M02 Gestion de clientes,Registrar y actualizar clientes,Cliente,ClienteModel; sp_crear_cliente sp_actualizar_cliente
+3,Yan,M03 Gestion de servicios,Registrar y actualizar servicios,Servicio,ServicioModel; sp_crear_servicio sp_actualizar_servicio
+4,Junior,M04 Ordenes de servicio,Crear programar asignar personal y cambiar estado,OrdenServicio,OrdenServicioModel; sp_crear_orden sp_asignar_personal_orden sp_programar_orden sp_cambiar_estado_orden
+5,Franco,M05 Detalles y cotizacion,Agregar o quitar detalles y confirmar conformidad,DetalleOrden,DetalleOrdenModel; sp_agregar_detalle sp_eliminar_detalle sp_confirmar_conformidad

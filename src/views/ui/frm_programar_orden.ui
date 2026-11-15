@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProgramarOrdenDialog</class>
+ <widget class="QDialog" name="frm_programar_orden">
+  <property name="windowTitle"><string>Programar orden</string></property>
+  <property name="minimumSize"><size><width>360</width><height>0</height></size></property>
+  <layout class="QVBoxLayout" name="layout_principal">
+   <item><layout class="QFormLayout" name="layout_campos">
+    <item row="0" column="0"><widget class="QLabel" name="lbl_fecha"><property name="text"><string>Fecha:</string></property></widget></item><item row="0" column="1"><widget class="QDateEdit" name="dt_fecha"><property name="calendarPopup"><bool>true</bool></property><property name="displayFormat"><string>yyyy-MM-dd</string></property></widget></item>
+    <item row="1" column="0"><widget class="QLabel" name="lbl_hora"><property name="text"><string>Hora:</string></property></widget></item><item row="1" column="1"><widget class="QTimeEdit" name="tm_hora"><property name="displayFormat"><string>HH:mm:ss</string></property></widget></item>
+    <item row="2" column="0"><widget class="QLabel" name="lbl_duracion"><property name="text"><string>Duración:</string></property></widget></item><item row="2" column="1"><widget class="QDoubleSpinBox" name="spn_duracion"><property name="maximum"><double>9999.000000000000000</double></property><property name="decimals"><number>2</number></property><property name="suffix"><string> horas</string></property></widget></item>
+   </layout></item>
+   <item><layout class="QHBoxLayout" name="layout_botones"><item><spacer name="espaciador"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item><item><widget class="QPushButton" name="btn_cancelar"><property name="text"><string>Cancelar</string></property></widget></item><item><widget class="QPushButton" name="btn_guardar"><property name="text"><string>Guardar</string></property></widget></item></layout></item>
+  </layout>
+ </widget><resources/><connections/>
+</ui>

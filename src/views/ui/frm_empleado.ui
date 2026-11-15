@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>EmpleadoDialog</class>
+ <widget class="QDialog" name="frm_empleado">
+  <property name="windowTitle"><string>Crear empleado</string></property>
+  <property name="minimumSize"><size><width>390</width><height>0</height></size></property>
+  <layout class="QVBoxLayout" name="layout_principal">
+   <item><layout class="QFormLayout" name="layout_campos">
+    <item row="0" column="0"><widget class="QLabel" name="lbl_nombre"><property name="text"><string>Nombre completo:</string></property></widget></item><item row="0" column="1"><widget class="QLineEdit" name="txt_nombre"/></item>
+    <item row="1" column="0"><widget class="QLabel" name="lbl_correo"><property name="text"><string>Correo:</string></property></widget></item><item row="1" column="1"><widget class="QLineEdit" name="txt_correo"/></item>
+    <item row="2" column="0"><widget class="QLabel" name="lbl_clave"><property name="text"><string>Clave (mínimo 8):</string></property></widget></item><item row="2" column="1"><widget class="QLineEdit" name="txt_clave"><property name="echoMode"><enum>QLineEdit::Password</enum></property></widget></item>
+    <item row="3" column="0"><widget class="QLabel" name="lbl_rol"><property name="text"><string>Rol:</string></property></widget></item><item row="3" column="1"><widget class="QComboBox" name="cbx_rol"><item><property name="text"><string>Tecnico</string></property></item><item><property name="text"><string>Supervisor</string></property></item><item><property name="text"><string>Administrativo</string></property></item></widget></item>
+    <item row="4" column="0"><widget class="QLabel" name="lbl_nivel"><property name="text"><string>Nivel de prioridad:</string></property></widget></item><item row="4" column="1"><widget class="QLineEdit" name="txt_nivel"/></item>
+    <item row="5" column="0"><widget class="QLabel" name="lbl_certificacion"><property name="text"><string>Certificación sanitaria:</string></property></widget></item><item row="5" column="1"><widget class="QLineEdit" name="txt_certificacion"/></item>
+    <item row="6" column="0"><widget class="QLabel" name="lbl_disponible"><property name="text"><string>Disponible:</string></property></widget></item><item row="6" column="1"><widget class="QCheckBox" name="chk_disponible"><property name="text"><string>Sí</string></property><property name="checked"><bool>true</bool></property></widget></item>
+   </layout></item>
+   <item><layout class="QHBoxLayout" name="layout_botones"><item><spacer name="espaciador"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item><item><widget class="QPushButton" name="btn_cancelar"><property name="text"><string>Cancelar</string></property></widget></item><item><widget class="QPushButton" name="btn_guardar"><property name="text"><string>Guardar</string></property></widget></item></layout></item>
+  </layout>
+ </widget><resources/><connections/>
+</ui>

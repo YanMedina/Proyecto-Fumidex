@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ServiciosResumenView</class>
+ <widget class="QDialog" name="frm_servicios_resumen">
+  <property name="windowTitle"><string>Resumen de servicios</string></property>
+  <property name="minimumSize"><size><width>600</width><height>420</height></size></property>
+  <layout class="QVBoxLayout" name="layout_principal">
+   <property name="leftMargin"><number>16</number></property><property name="topMargin"><number>16</number></property><property name="rightMargin"><number>16</number></property><property name="bottomMargin"><number>16</number></property><property name="spacing"><number>10</number></property>
+   <item><widget class="QLabel" name="lbl_titulo"><property name="text"><string>Resumen de servicios</string></property></widget></item>
+   <item><widget class="QLabel" name="lbl_total_titulo"><property name="text"><string>Servicios registrados</string></property></widget></item>
+   <item><widget class="QLabel" name="lbl_total"><property name="text"><string>0</string></property></widget></item>
+   <item><widget class="QLabel" name="lbl_promedio_titulo"><property name="text"><string>Precio promedio</string></property></widget></item>
+   <item><widget class="QLabel" name="lbl_precio_promedio"><property name="text"><string>S/ 0.00</string></property></widget></item>
+   <item><widget class="QLabel" name="lbl_tipos_titulo"><property name="text"><string>Tipos de servicio</string></property></widget></item>
+   <item><widget class="QLabel" name="lbl_tipos_activos"><property name="text"><string>0</string></property></widget></item>
+   <item><widget class="QLabel" name="lbl_distribucion"><property name="text"><string>Servicios por tipo</string></property></widget></item>
+   <item><widget class="QTableWidget" name="tbl_resumen_tipos"><property name="alternatingRowColors"><bool>true</bool></property><property name="showGrid"><bool>true</bool></property><property name="columnCount"><number>3</number></property><property name="rowCount"><number>0</number></property><property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property><property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property><column><property name="text"><string>Tipo</string></property></column><column><property name="text"><string>Cantidad</string></property></column><column><property name="text"><string>Precio promedio</string></property></column></widget></item>
+   <item><widget class="QLabel" name="lbl_alcance"><property name="text"><string>Resumen del catálogo</string></property></widget></item>
+   <item><layout class="QHBoxLayout" name="layout_acciones"><item><spacer name="espaciador"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item><item><widget class="QPushButton" name="btn_cerrar"><property name="text"><string>Cerrar</string></property></widget></item></layout></item>
+  </layout>
+ </widget><resources/><connections/>
+</ui>

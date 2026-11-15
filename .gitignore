@@ -1,0 +1,9 @@
+!.env.example
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pip-temp/
+.pytest_cache/
+config.bat
+node_modules

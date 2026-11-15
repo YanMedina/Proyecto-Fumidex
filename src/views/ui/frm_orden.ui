@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OrdenDialog</class>
+ <widget class="QDialog" name="frm_orden">
+  <property name="windowTitle"><string>Crear orden</string></property>
+  <property name="minimumSize"><size><width>380</width><height>0</height></size></property>
+  <layout class="QVBoxLayout" name="layout_principal">
+   <item><layout class="QFormLayout" name="layout_campos">
+    <item row="0" column="0"><widget class="QLabel" name="lbl_numero"><property name="text"><string>Número:</string></property></widget></item><item row="0" column="1"><widget class="QLineEdit" name="txt_numero"><property name="placeholderText"><string>Número de orden</string></property></widget></item>
+    <item row="1" column="0"><widget class="QLabel" name="lbl_cliente"><property name="text"><string>ID del cliente:</string></property></widget></item><item row="1" column="1"><widget class="QSpinBox" name="spn_cliente"><property name="minimum"><number>1</number></property><property name="maximum"><number>999999999</number></property></widget></item>
+    <item row="2" column="0"><widget class="QLabel" name="lbl_supervisor"><property name="text"><string>ID supervisor (opcional):</string></property></widget></item><item row="2" column="1"><widget class="QSpinBox" name="spn_supervisor"><property name="maximum"><number>999999999</number></property><property name="specialValueText"><string>Sin asignar</string></property></widget></item>
+    <item row="3" column="0"><widget class="QLabel" name="lbl_tecnico"><property name="text"><string>ID técnico (opcional):</string></property></widget></item><item row="3" column="1"><widget class="QSpinBox" name="spn_tecnico"><property name="maximum"><number>999999999</number></property><property name="specialValueText"><string>Sin asignar</string></property></widget></item>
+   </layout></item>
+   <item><layout class="QHBoxLayout" name="layout_botones"><item><spacer name="espaciador"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item><item><widget class="QPushButton" name="btn_cancelar"><property name="text"><string>Cancelar</string></property></widget></item><item><widget class="QPushButton" name="btn_guardar"><property name="text"><string>Crear</string></property></widget></item></layout></item>
+  </layout>
+ </widget><resources/><connections/>
+</ui>

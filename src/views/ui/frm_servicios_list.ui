@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ServiciosListView</class>
+ <widget class="QWidget" name="frm_servicios_list">
+  <property name="windowTitle"><string>Servicios</string></property>
+  <property name="minimumSize"><size><width>760</width><height>500</height></size></property>
+  <layout class="QVBoxLayout" name="layout_principal">
+   <property name="leftMargin"><number>16</number></property><property name="topMargin"><number>16</number></property><property name="rightMargin"><number>16</number></property><property name="bottomMargin"><number>16</number></property><property name="spacing"><number>10</number></property>
+   <item><widget class="QLabel" name="lbl_titulo"><property name="text"><string>Catálogo de servicios</string></property></widget></item>
+   <item><layout class="QHBoxLayout" name="layout_busqueda"><item><widget class="QLineEdit" name="txt_buscar"><property name="placeholderText"><string>Buscar por nombre o tipo</string></property></widget></item><item><widget class="QPushButton" name="btn_buscar"><property name="text"><string>Buscar</string></property></widget></item></layout></item>
+   <item><widget class="QLabel" name="lbl_total_caption"><property name="text"><string>Servicios encontrados:</string></property></widget></item>
+   <item><widget class="QLabel" name="lbl_total_servicios"><property name="text"><string>0</string></property></widget></item>
+   <item><widget class="QTableWidget" name="tbl_servicios"><property name="alternatingRowColors"><bool>true</bool></property><property name="columnCount"><number>5</number></property><property name="rowCount"><number>0</number></property><property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property><property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property><property name="selectionMode"><enum>QAbstractItemView::SingleSelection</enum></property><column><property name="text"><string>ID</string></property></column><column><property name="text"><string>Nombre</string></property></column><column><property name="text"><string>Tipo</string></property></column><column><property name="text"><string>Precio base</string></property></column><column><property name="text"><string>Unidad</string></property></column></widget></item>
+   <item><layout class="QHBoxLayout" name="layout_acciones"><item><widget class="QLabel" name="lbl_estado"><property name="text"><string>Listo</string></property></widget></item><item><spacer name="espaciador_acciones"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item><item><widget class="QPushButton" name="btn_eliminar"><property name="enabled"><bool>false</bool></property><property name="text"><string>Eliminar</string></property></widget></item><item><widget class="QPushButton" name="btn_editar"><property name="enabled"><bool>false</bool></property><property name="text"><string>Editar</string></property></widget></item><item><widget class="QPushButton" name="btn_nuevo"><property name="text"><string>Nuevo servicio</string></property></widget></item></layout></item>
+  </layout>
+ </widget><resources/><connections/>
+</ui>

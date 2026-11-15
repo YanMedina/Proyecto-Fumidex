@@ -1,0 +1,59 @@
+@startuml
+title Sistema Fumidex - arquitectura MVC
+package Vista {
+ class "main.py" as Main
+}
+package Controladores {
+ class AuthController
+ class ClienteController
+ class ServicioController
+ class OrdenServicioController
+ class DetalleOrdenController
+}
+package Entidades {
+ abstract class Usuario
+ class UsuarioGeneral
+ class Empleado
+ class Tecnico
+ class Supervisor
+ class Administrativo
+ class Cliente
+ class Servicio
+ class OrdenServicio
+ class DetalleOrden
+}
+package ModelosOperativos {
+ class UsuarioModel
+ class ClienteModel
+ class ServicioModel
+ class OrdenServicioModel
+ class DetalleOrdenModel
+}
+package Persistencia {
+ class ConexionBD
+ class OperacionSP
+ database MySQL
+}
+Usuario <|-- UsuarioGeneral
+Usuario <|-- Empleado
+Empleado <|-- Tecnico
+Empleado <|-- Supervisor
+Empleado <|-- Administrativo
+Main --> AuthController
+Main --> ClienteController
+Main --> ServicioController
+Main --> OrdenServicioController
+Main --> DetalleOrdenController
+AuthController --> UsuarioModel
+ClienteController --> ClienteModel
+ServicioController --> ServicioModel
+OrdenServicioController --> OrdenServicioModel
+DetalleOrdenController --> DetalleOrdenModel
+UsuarioModel --> OperacionSP
+ClienteModel --> OperacionSP
+ServicioModel --> OperacionSP
+OrdenServicioModel --> OperacionSP
+DetalleOrdenModel --> OperacionSP
+OperacionSP --> ConexionBD
+ConexionBD --> MySQL
+@enduml

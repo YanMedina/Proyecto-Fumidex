@@ -1,14 +1,40 @@
-from .conexion import obtener_conexion
+"""DAO común para ejecutar procedimientos almacenados con transacciones seguras."""
 
-def ejecutar(procedimiento,parametros=(),consulta=False):
-    conexion=obtener_conexion(); cursor=conexion.cursor(dictionary=True); filas=[]
+from mysql.connector import IntegrityError
+
+from src.database.conexion import obtener_conexion
+from src.exceptions import PersistenciaError
+
+
+def ejecutar(procedimiento, parametros=(), consulta=False):
+    conexion = None
+    cursor = None
     try:
-        cursor.callproc(procedimiento,parametros)
-        for resultado in cursor.stored_results(): filas.extend(resultado.fetchall())
-        if consulta: conexion.rollback()
-        else: conexion.commit()
+        conexion = obtener_conexion()
+        cursor = conexion.cursor(dictionary=True)
+        cursor.callproc(procedimiento, tuple(parametros or ()))
+        filas = []
+        for resultado in cursor.stored_results():
+            filas.extend(resultado.fetchall())
+        if consulta:
+            conexion.rollback()
+        else:
+            conexion.commit()
         return filas
+    except IntegrityError as error:
+        if conexion and conexion.is_connected():
+            conexion.rollback()
+        if getattr(error, "errno", None) == 1451:
+            raise PersistenciaError(
+                "No se puede eliminar el registro porque existen datos relacionados."
+            ) from error
+        raise
     except Exception:
-        conexion.rollback(); raise
+        if conexion and conexion.is_connected():
+            conexion.rollback()
+        raise
     finally:
-        cursor.close(); conexion.close()
+        if cursor:
+            cursor.close()
+        if conexion and conexion.is_connected():
+            conexion.close()
